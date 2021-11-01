@@ -2,9 +2,9 @@
 
 Welcome to the BetterAutostart wiki, here you can find all sort of important information:
 
-What is Better Autostart
-Why should i use BetterAutostart
-How to Download
-How to use it
-How to Contribute
-Submitting Feedback
+* What is BetterAutostart?
+* How to Download BetterAutostart?
+* How to Use BetterAutostart?
+* How to Contribute?
+* How to Submitt a Bug or request a Feature
+
