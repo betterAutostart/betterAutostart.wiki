@@ -10,4 +10,4 @@
 
 # More Information
 
-Mor Information or "How to's" can be found in the default readme.md file of this repository or on the [website](https://betterautostart.com).
+More information and guides can be found in the default readme.md file of this repository or on the [website](https://betterautostart.com).
