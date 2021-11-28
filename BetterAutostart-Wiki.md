@@ -1,5 +1,3 @@
-# BetterAutostart Wiki
-
 Welcome to the BetterAutostart wiki, here you can find all sort of important information:
 
 ## Overview
