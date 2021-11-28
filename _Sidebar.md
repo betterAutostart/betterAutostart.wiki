@@ -1,12 +1,12 @@
 # Overview
 
-[What is Better Autostart and who is it made for](https://github.com/Erijl/betterAutostart/wiki/What-is-BetterAutostart-and-who-is-it-made-for)
+[What is Better Autostart and who is it made for](https://github.com/Erijl/betterAutostart/wiki/What-is-Better-Autostart-and-who-is-it-made-for)
 
 # How to
 
-[How to download Better Autostart](https://github.com/Erijl/betterAutostart/wiki/How-to-download-BetterAutostart)
+[How to download Better Autostart](https://github.com/Erijl/betterAutostart/wiki/How-to-download-Better-Autostart)
 
-[How to use Better Autostart](https://github.com/Erijl/betterAutostart/wiki/How-to-use-BetterAutostart)
+[How to use Better Autostart](https://github.com/Erijl/betterAutostart/wiki/How-to-use-Better-Autostart)
 
 # More Information
 
