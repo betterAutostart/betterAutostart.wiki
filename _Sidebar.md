@@ -8,6 +8,8 @@
 
 [How to use Better Autostart](https://github.com/Erijl/betterAutostart/wiki/How-to-use-Better-Autostart)
 
+[How to Build the project](https://github.com/Erijl/betterAutostart/wiki/How-to-Build-the-Project)
+
 # More Information
 
 More information and guides can be found in the default readme.md file of this repository or on the [website](https://betterautostart.com).
