@@ -6,6 +6,9 @@ Welcome to the BetterAutostart wiki, here you can find all sort of important inf
 
 ## How to
 
+
+[How to Contribute](https://github.com/Erijl/betterAutostart/wiki/How-to-Contribute)
+
 [How to download Better Autostart](https://github.com/Erijl/betterAutostart/wiki/How-to-download-Better-Autostart)
 
 [How to use Better Autostart](https://github.com/Erijl/betterAutostart/wiki/How-to-use-Better-Autostart)
