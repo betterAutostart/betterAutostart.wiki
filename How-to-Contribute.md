@@ -5,7 +5,7 @@ First fork the repository to your own account:
 `git remote add fork https://github.com/[YOUR_USERNAME]/betterAutostart.git`
 
 
-After forking the repository to your own github create a new branch named the following:
+After forking the repository to your own GitHub, create a new branch named the following:
 - If you want to contribute code: FEATURENAME_feature or FIXNAME_bugfix
 - If you want to add/edit a translation, name it: LANGUAGECODE_translation
 
@@ -18,6 +18,9 @@ Now you have implemented your feature or fixed a bug, push it to your fork and o
 
 
 # Code
+
+Only fix issues and implement feature request's within the Issues tab which have the label ["Approved"](https://github.com/Erijl/betterAutostart/labels/approved), else there is no guarantee I will accept the PR.
+Every addition which wants to be made needs to be listed in the Issues tab first, and Approved.
 
 # Language
 
