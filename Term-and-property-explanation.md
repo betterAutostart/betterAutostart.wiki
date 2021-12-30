@@ -2,7 +2,7 @@
 Explanation of terms used within the whole wiki and explanation of properties which can be found in the given windows in the app.
 
 ## Autostart Profiles
-Autostart Profiles are the group's which contain the Executables ([see below]()) and some properties,
+Autostart Profiles are the group's which contain the Executables ([see below](#Executables)) and some properties,
 
  1. Autostart with App [If checked, starts profile immediately when BetterAutostart is launched]
  2. Execute as Admin [If checked, executes ALL Executables within as Administrator]
