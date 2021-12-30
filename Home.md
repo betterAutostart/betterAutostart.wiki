@@ -15,6 +15,10 @@ Welcome to the BetterAutostart wiki, here you can find all sort of important inf
 
 [How to Build the project](https://github.com/Erijl/betterAutostart/wiki/How-to-Build-the-Project)
 
+## Term Explanation
+
+[Term and property explanation](https://github.com/Erijl/betterAutostart/wiki/Term-and-property-explanation)
+
 ## More Information
 
 More information and guides can be found in the default readme.md file of this repository or on the [website](https://betterautostart.com).
