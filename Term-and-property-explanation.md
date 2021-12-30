@@ -12,9 +12,9 @@ Hotkeys are not yet implemented but will be soon, more information coming!
 
 
 ## Executables
-An Executable is a path to a program, file or also program shortcut ([see below]()). It also inherits some properties which can be useful:
+An Executable is a path to a program, file or also program shortcut ([see below](#executable-paths)). It also inherits some properties which can be useful:
 
- - Path [The system path hinting at the executable] ([see below]())
+ - Path [The system path hinting at the executable] ([see below](#executable-paths))
  - Name [You can individually rename the executable, so there isn't "word.exe" listed, more like "Word" for example]
  - Execute as admin [If selected, executes the linked executable as Admin if permission is granted]
  - Auto Restart [If the Executable may crash or something else happens and the system can't find it running, it will be relaunched within 1sec]
