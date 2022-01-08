@@ -1,5 +1,5 @@
 # How to
-Small guide on how to get you started. Instead of reading you can also watch a short non-commented video [here]().
+Small guide on how to get you started. Instead of reading you can also watch a short non-commented video [here](https://www.youtube.com/watch?v=U-bfmbNHBc0).
 
 ## Creating your first Autostart Profile
 Simply select in the side menu ["Autostart Profiles"](https://github.com/Erijl/betterAutostart/wiki/Term-and-property-explanation#autostart-profiles) and hit the plus Sign in the upper right-hand corner to create a blank profile. After creating a blank profile, just hit the "Edit" button and give it a custom name as well as some Executable paths.
